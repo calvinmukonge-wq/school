@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+    font-family: poppins, sans-serif;
+}
+header{
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+header h1{
+    coloor: #333;
+    font-size: 24px;
+}
+.form-container{
+    max-width: 400px;
+    margin:50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+}
+.mail, .word{
+    margin-bottom: 15px;
+}
+.mail label, .word label{
+    margin-bottom: 15px;
+    gap: 5px;
+    font-size: 14px;
+}
+.mail input, .word input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+}
+input[type='submit']{
+    color: green;
+    background-color: #f0f0f0;
+    width: 50px;
+    border-radius: 5px;
+    height: 25px;
+
+}
+input[type='submit']:hover{
+    color: red;
+}
